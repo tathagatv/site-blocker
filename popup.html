@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Site Blocker</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="popup">
+    <h1>Site Blocker</h1>
+    <form id="form">
+      <input id="input" aria-label="Site to block" placeholder="example.com" autocomplete="off" spellcheck="false" autofocus>
+      <button>Block</button>
+    </form>
+    <p id="message" role="status"></p>
+    <button id="current" class="wide" hidden></button>
+    <ul id="list"></ul>
+    <p id="empty" hidden>No sites blocked.</p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
